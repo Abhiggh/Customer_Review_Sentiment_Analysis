@@ -331,9 +331,9 @@ st.markdown(
       </div>
       <div class="hero-side">
         <div class="hero-side-label">Sentiment categories</div>
-        <div class="class-row"><div class="class-left"><span class="class-dot positive"></span>Positive</div><span class="class-code">01</span></div>
-        <div class="class-row"><div class="class-left"><span class="class-dot neutral"></span>Neutral</div><span class="class-code">02</span></div>
-        <div class="class-row"><div class="class-left"><span class="class-dot negative"></span>Negative</div><span class="class-code">03</span></div>
+        <div class="class-row"><div class="class-left"><span class="class-dot positive"></span>Positive</div></div>
+        <div class="class-row"><div class="class-left"><span class="class-dot neutral"></span>Neutral</div></div>
+        <div class="class-row"><div class="class-left"><span class="class-dot negative"></span>Negative</div></div>
       </div>
     </section>
     <div class="fact-grid">
@@ -428,22 +428,6 @@ with batch_tab:
                 type=["csv", "xlsx", "xls"],
                 help="Supported formats: CSV, XLSX and XLS.",
             )
-            st.caption("Your original columns are retained. Prediction columns are added to the exported results.")
-
-    with schema_col:
-        st.markdown(
-            """
-            <div class="guide-card">
-              <div class="guide-icon">▦</div>
-              <div class="guide-title">Prepare your file</div>
-              <div class="guide-copy">Use one of the supported column layouts below. Column names are case-sensitive.</div>
-              <div class="guide-step"><span class="step-num">A</span><span><strong>body</strong> — required review text<br/><strong>title</strong> — optional review heading</span></div>
-              <div class="guide-step"><span class="step-num">B</span><span><strong>text</strong> — one column containing the complete review.</span></div>
-              <div class="guide-copy" style="margin-top:.9rem;padding-top:.75rem;border-top:1px solid #eceefa;">Empty review rows are skipped. Results can be downloaded as a CSV file.</div>
-            </div>
-            """,
-            unsafe_allow_html=True,
-        )
 
     if uploaded_file is not None:
         try:
