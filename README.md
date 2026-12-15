@@ -3,6 +3,8 @@
 <p align="center">
   <strong>Customer Review Sentiment Analysis</strong><br />
   An NLP application for classifying customer feedback into Positive, Neutral, and Negative sentiment.
+
+  <p align="center"> <a href="https://reviewpulse01.streamlit.app/"><strong>🚀 Launch App</strong></a></p>
 </p>
 
 
@@ -17,19 +19,22 @@ The application uses a trained **Linear Support Vector Machine (Linear SVM)** cl
 The interface is organised around two workflows, with a focused review-entry form, an at-a-glance prediction result, and a batch-analysis view for reviewing sentiment distribution and exporting results.
 
 <p align="center">
-  <img src="screenshots/01-single-review.png" alt="ReviewPulse single-review analysis interface" width="100%" />
+  <img width="1577" height="1612" alt="ReviewPulse01" src="https://github.com/user-attachments/assets/cb66c2c5-7500-4b5c-bfae-3d3f14f30325" />
+
   <br />
   <em>Single-review workspace</em>
 </p>
 
 <p align="center">
-  <img src="screenshots/02-single-prediction.png" alt="ReviewPulse example positive sentiment prediction" width="100%" />
+  <img width="1577" height="1918" alt="ReviewPulse02" src="https://github.com/user-attachments/assets/96219c37-a06e-43c7-b193-93ffd90b7ddf" />
+
   <br />
   <em>Individual prediction result</em>
 </p>
 
 <p align="center">
-  <img src="screenshots/03-batch-analysis.png" alt="ReviewPulse batch sentiment analysis interface and result summary" width="100%" />
+  <img width="1577" height="2154" alt="ReviewPulse03" src="https://github.com/user-attachments/assets/b3c54a01-61c4-4622-b05f-1dd548bfb46b" />
+
   <br />
   <em>Batch analysis and sentiment distribution</em>
 </p>
