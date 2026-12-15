@@ -116,11 +116,7 @@ ReviewPulse/
 ├── README.md
 ├── .gitignore
 ├── .streamlit/
-│   └── config.toml
-└── screenshots/
-    ├── 01-single-review.png
-    ├── 02-single-prediction.png
-    └── 03-batch-analysis.png
+    └── config.toml
 ```
 
 ## Run locally
@@ -179,7 +175,7 @@ The `title` column is optional when `body` is present.
 | Battery life. The battery lasts all day and works as expected. |
 | Delivery. The package arrived late and the box was damaged. |
 
-### Output fields
+## Output fields
 
 The batch result retains the uploaded columns and adds:
 
@@ -188,13 +184,5 @@ The batch result retains the uploaded columns and adds:
 
 The on-screen table displays up to the first 500 rows. The CSV export contains the complete processed table.
 
-## Model and data considerations
-
-- The saved model was serialized with Joblib. Only use model artifacts from a trusted source.
-- Keep the scikit-learn version aligned with the environment used to create the artifact. The provided dependency file pins the version used for serialization.
-- Do not commit credentials, access tokens, private datasets, or local environment files.
-- A sentiment prediction is a model output, not a verified fact about a product, seller, or customer experience. Interpret results in context.
-
----
 
 <p align="center"><sub>ReviewPulse · Customer Review Sentiment Analysis</sub></p>
