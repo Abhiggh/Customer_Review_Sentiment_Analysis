@@ -5,11 +5,6 @@
   An NLP application for classifying customer feedback into Positive, Neutral, and Negative sentiment.
 </p>
 
-<p align="center">
-  <code>Python</code> &nbsp; <code>Streamlit</code> &nbsp; <code>TF-IDF</code> &nbsp; <code>Linear SVM</code>
-</p>
-
----
 
 ## Overview
 
@@ -38,8 +33,6 @@ The interface is organised around two workflows, with a focused review-entry for
   <br />
   <em>Batch analysis and sentiment distribution</em>
 </p>
-
-> **Preview note:** The images above are static interface previews of the redesigned layout. The single-review example and batch table use sample review text; the batch counts are illustrative outputs from the saved model, not results from the original training dataset.
 
 ## Key capabilities
 
